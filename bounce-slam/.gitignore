@@ -1,3 +1,11 @@
 # Godot 4+ specific ignores
 .godot/
 /android/
+bounce-slam/bounce slam.apk
+.gitignore
+bounce-slam/bounce slam.aab
+bounce-slam/*.apk
+bounce-slam/*.aab
+*.apk
+*.aab
+bounce-slam/bounce slam.aab
